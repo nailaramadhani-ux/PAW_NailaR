@@ -29,3 +29,5 @@ Aplikasi web manajemen daftar tugas perkuliahan berbasis **TypeScript** dan **Vi
 1. **Install dependencies**
    ```bash
    npm install
+
+    **Catatan:** Proyek dikelola menggunakan Git dengan alur branch, pull request, dan penyelesaian conflict.
