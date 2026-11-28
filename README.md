@@ -5,7 +5,7 @@ Aplikasi web manajemen daftar tugas perkuliahan berbasis **TypeScript** dan **Vi
 - **Nama:** Naila Ramadhani
 - **NIM:** 1247050026
 - **Kelas:** C
-- **Demo Aplikasi:** `https://<nama-proyek>.vercel.app` *(perbarui setelah deploy Vercel)*
+- **Demo Aplikasi:** `https://paw-naila-r.vercel.app/` 
 
 
 ## Fitur Utama
