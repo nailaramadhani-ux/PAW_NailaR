@@ -1,0 +1,17 @@
+{
+  "name": "tugasnaila-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplikasi manajemen daftar tugas kuliah sederhana berbasis TypeScript dan Vite.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}
